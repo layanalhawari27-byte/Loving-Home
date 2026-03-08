@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loving Homes - Dog Hotel</title>
+  <link rel="stylesheet" href="style2.css">
+  <script defer src="javascript2.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Loving Homes</div>
+  <nav>
+    <ul>
+      <li><a href="#home">الرئيسية</a></li>
+      <li><a href="#packages">الباقات</a></li>
+      <li><a href="#facilities">المرافق</a></li>
+      <li><a href="#faq">الأسئلة</a></li>
+      <li><a href="#contact">اتصل بنا</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>مرحبا بكم في Loving Homes</h1>
+  <p>أفضل مكان لرعاية كلبك أثناء غيابك</p>
+  <button onclick="scrollToPackages()">استكشف الباقات</button>
+</section>
+
+<section class="facilities" id="facilities">
+  <h2>المرافق التي نقدمها</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>غرف مريحة</h3>
+      <p>غرف مجهزة بتدفئة وتبريد أرضي لضمان راحة الحيوانات.</p>
+    </div>
+    <div class="card">
+      <h3>مناطق لعب</h3>
+      <p>مناطق لعب داخلية وخارجية آمنة للحيوانات الأليفة.</p>
+    </div>
+    <div class="card">
+      <h3>خدمات بيطرية</h3>
+      <p>خدمات بيطرية متوفرة على مدار 24 ساعة.</p>
+    </div>
+    <div class="card">
+      <h3>تحديثات يومية</h3>
+      <p>إرسال صور وتحديثات يومية للمالك.</p>
+    </div>
+  </div>
+</section>
+
+<section class="packages" id="packages">
+  <h2>باقات الإقامة</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>باقة اليوم</h3>
+      <p>مشي مرتين يوميا وأنشطة لعب مختلفة للحيوانات.</p>
+    </div>
+    <div class="card">
+      <h3>الباقة الكلاسيكية</h3>
+      <p>إقامة مريحة مع أنشطة يومية ومناطق استرخاء.</p>
+    </div>
+    <div class="card">
+      <h3>الباقة المميزة</h3>
+      <p>أربع أنشطة يوميا مع تحديثات وصور يومية للمالك.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <h2>عن Loving Homes</h2>
+  <p>
+    Loving Homes هو فندق متخصص لرعاية الكلاب في هونج كونج.
+    نقدم بيئة آمنة ومريحة للحيوانات الأليفة مع مجموعة متنوعة من الأنشطة
+    والخدمات لضمان راحتها وسعادتها أثناء غياب أصحابها.
+  </p>
+</section>
+
+<section id="faq">
+  <h2>الأسئلة الشائعة</h2>
+  <div class="faq-item">
+    <h3 onclick="toggleFAQ(this)">هل يمكنني زيارة الفندق قبل الحجز؟</h3>
+    <p>نعم يمكن ترتيب زيارة مسبقة للتعرف على المرافق.</p>
+  </div>
+  <div class="faq-item">
+    <h3 onclick="toggleFAQ(this)">هل يتم إرسال تحديثات يومية؟</h3>
+    <p>نعم يتم إرسال صور وتحديثات للحيوان يوميا.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>اتصل بنا</h2>
+  <form onsubmit="return submitForm()">
+    <input type="text" placeholder="الاسم" required>
+    <input type="email" placeholder="البريد الإلكتروني" required>
+    <textarea placeholder="رسالتك"></textarea>
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Loving Homes - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
